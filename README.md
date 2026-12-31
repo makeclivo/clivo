@@ -18,6 +18,13 @@
   <img src="https://img.shields.io/badge/sign--up-not%20required-1e1e1e" alt="Sign-up not required" />
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/demo-dark.webp" />
+    <img src=".github/demo-light.webp" alt="A page about a bookshop's new reading room, open on a whiteboard with PDFs, a sticky note and a flowchart around it. A line dragged out of the page becomes a sticky note, then goes back in. In front are a graph of linked docs and a search for one word." width="880" />
+  </picture>
+</p>
+
 ## What is it?
 
 Clivo is a place to think. Sometimes you write, sometimes you draw, and often you need both, so Clivo puts a notebook and a whiteboard in one app. It runs in your browser and keeps your docs on your device.
@@ -52,9 +59,7 @@ Clivo is a place to think. Sometimes you write, sometimes you draw, and often yo
 
 ## Get started
 
-Open [clivo.so](https://clivo.so) and start writing. There's nothing to install and no account to make.
-
-See [what's new](https://clivo.so/changelog), or read the [FAQs](https://clivo.so/faqs).
+Open [clivo.so](https://clivo.so) and start writing. There's nothing to install and no account to make. See [what's new](https://clivo.so/changelog), or read the [FAQs](https://clivo.so/faqs).
 
 ## Issues
 
