@@ -21,7 +21,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/demo-dark.webp" />
-    <img src=".github/demo-light.webp" alt="A page about a bookshop's new reading room, open on a whiteboard with PDFs, a sticky note and a flowchart around it. A line dragged out of the page becomes a sticky note, then goes back in. In front are a graph of linked docs and a search for one word." width="880" />
+    <img src=".github/demo-light.webp" alt="A page about a bookshop's new reading room, with a voice note in it, open on a whiteboard with a sketch of the room beside it. A line dragged out of the page becomes a sticky note, then goes back in." width="880" />
   </picture>
 </p>
 
