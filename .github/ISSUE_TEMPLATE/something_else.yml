@@ -1,0 +1,10 @@
+name: Something else
+description: A question, some feedback or anything else
+labels: ["question"]
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: What's on your mind?
+    validations:
+      required: true

@@ -1,0 +1,26 @@
+name: Feature request
+description: Suggest something new, or a better way to do something
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Tell us about the work you're doing and where Clivo gets in the way.
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+    validations:
+      required: true
+
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else?
+      description: Workarounds you've tried, screenshots, or other apps that do this well.
+    validations:
+      required: false
